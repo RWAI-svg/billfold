@@ -1,0 +1,14 @@
+Design credit and scope of the license
+
+Billfold is a modified version of an earlier open-source app. The MIT License in
+LICENSE applies to the source code.
+
+The visual design the screens are based on is "iOS Cryptocurrency Wallet" by
+Atiqur Rahaman:
+https://dribbble.com/shots/10541859-Mobile-Wallet-Concept-Sketch-Freebie
+Published on Sketch App Sources:
+https://www.sketchappsources.com/free-source/4346-mobile-wallet-cryptocurrency-concept-sketch-freebie-resource.html
+
+The design remains the property of its owner and is not licensed under MIT.
+Changes made for Billfold: name, colors, sample data, pictures and icon, a phone
+frame in the browser and the back arrow.
